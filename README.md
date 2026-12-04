@@ -1,2 +1,5 @@
 # artwork
-Official logos, wallpapers, Plymouth boot splash screens, GRUB themes, and terminal ASCII banners.
+
+Status: scaffold (README only; implementation pending).
+
+Official logos, wallpapers, boot splash, GRUB themes, and terminal branding assets.
